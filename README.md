@@ -20,8 +20,10 @@ Công cụ dòng lệnh (CLI) viết bằng Python giúp kiểm tra khả năng 
 Tải trực tiếp file `TcpIp.py` về máy hoặc clone repository của bạn:
 
 ```bash
-git clone <url-repository-cua-ban>
-cd <thu-muc-du-an>
+git clone https://github.com/TranHieu-1405/TcpIp.py
+cd ~/Downloads
+ls -la TcpIp.py
+python3 TcpIp.py example.com
 ```
 
 ## Cách sử dụng
